@@ -18,9 +18,17 @@
     <link rel="icon" href="icon.png" type="image/png">
     </head>
     <body class="bg-gradient-to-b from-gray-950 via-slate-900 to-gray-950 text-center">
+        <nav class="flex flex-wrap justify-center gap-6 sticky top-0 bg-slate-900/90 z-50 mb-16">
+            <a href="#ten1" class="text-white font-bold text-lg inline-block hover:scale-110 hover:text-red-400 animate-[rainbow_0.7s_linear_infinite] transition duration-300">Project 1</a>
+            <a href="#ten2" class="text-white font-bold text-lg inline-block hover:scale-110 hover:text-red-400 animate-[rainbow_0.7s_linear_infinite] transition duration-300">Project 2</a>
+            <a href="#el1" class="text-white font-bold text-lg inline-block hover:scale-110 hover:text-red-400 animate-[rainbow_0.7s_linear_infinite] transition duration-300">Project 3</a>
+            <a href="#el2" class="text-white font-bold text-lg inline-block hover:scale-110 hover:text-red-400 animate-[rainbow_0.7s_linear_infinite] transition duration-300">Project 4</a>
+            <a href="#tw1" class="text-white font-bold text-lg inline-block hover:scale-110 hover:text-red-400 animate-[rainbow_0.7s_linear_infinite] transition duration-300">Project 5</a>
+        </nav>
         <h1 id="top" class="font-bold font-[cursive] italic text-5xl mb-16 relative top-4 text-red-400 animate-[rainbow_0.7s_linear_infinite]">My projects</h1>
         <p class="text-left relative left-4"><a href="index.html" class="inline-block text-7xl font-bold text-white hover:scale-[1.35] transition duration-300">🔙</a> </p>
-        <P class="text-white relative -top-6 font-bold text-lg mb-16 text-xl"> Here is my first project! Grade 10 semester 1. Bridging Egypt's future!!</P>
+        <P class="text-white relative -top-6 font-bold text-lg mb-16 text-xl scroll-mt-16" id="ten1"> Here is my first project! Grade 10 semester 1</P>
+        <h1 class="text-blue-400 font-bold font-[cursive] text-4xl mb-16"> Bridging Egypt't future 🌉</h1>
     <div class="flex justify-center gap-48 mb-16">
 <div>
     <p class="text-white mb-32 font-bold font-[cursive]"> This is an image for the prototype:</p>   
@@ -34,7 +42,8 @@
     <h1 class="text-red-400 font-[cursive] mb-8 font-bold text-2xl animate-[rainbow_0.7s_linear_infinite] ">Project Description</h1>
     <p class="text-white font-[cursive]">It's a movable truss-bridge that opens using hydraulic press. We used two water syringes to push the movable part.</p>
         <p class="text-white font-[cursive]">The material used to construct the bridge is palm-greed and we used AB glue for stability. It was a fun project!</p>
-        <h1 class="text-white font-bold font-[cursive] text-2xl mb-16 mt-16"> Here is my second project! Grade 10 semester 2. Micro-hydropower Station</h1>
+        <h1 class="text-white font-bold font-[cursive] text-2xl mb-16 mt-16 scroll-mt-16" id="ten2"> Here is my second project! Grade 10 semester 2</h1>
+        <h1 class="text-cyan-500 font-bold font-[cursive] text-4xl mb-16"> Micro-hydropower station 💧</h1>
         <img src="cap2.png" class="w-96 rounded-lg mx-auto mb-16 hover:scale-105 transition duration-300">
         <h1 class="text-white mb-16 text-xl font-bold font-[cursive]"> Here are some photos of the prototype:</h1>
         <div class="flex justify-center gap-48 mb-16">
@@ -47,7 +56,8 @@
         <h1 class="text-red-500 animate-[rainbow_0.7s_linear_infinite] font-[cursive] font-bold text-2xl"> Project Description </h1>
         <p class="text-white font-[cursive] relative top-8"> A Micro-hydropower station that was constructed using a motor (worked as a generator) and WATER!!(sorry🙏 I couldn't find a better image for the exhibition)</p>
         <p class="text-white font-[cursive] relative top-12 mb-32"> We only constructed a stand for the bottle of water so gravity pulls it harder</p>
-        <h1 class="text-white font-bold font-[cursive] text-2xl mb-16"> Here is my third project! Grade 11 semester 1. Magnetic Stirrer</h1>
+        <h1 class="text-white font-bold font-[cursive] text-2xl mb-16 scroll-mt-16" id="el1"> Here is my third project! Grade 11 semester 1</h1>
+        <h1 class="text-rose-500 font-bold font-[cursive] text-4xl mb-16"> Magnetic Stirrer 🧲</h1>
         <div class="mb-16">
         <h1 class="text-white text-lg font-bold font-[cursive] mb-8">Here is an image of the prototype</h1>
         <img src="cap3.png" class="w-96 rounded-lg mx-auto hover:scale-105 transition duration-300">
@@ -63,8 +73,8 @@
 <p class="text-white font-[cursive] font-bold mb-32"> the magnet inside the jar spins too. It might seem easy but it was a NIGHTMARE ☠️🩻</p>
 
 
-<h1 class="text-white font-bold font-[cursive] text-2xl mb-16 mt-16"> This is my Fourth Project! and the most advanced one!</h1>
-<h1 class="text-green-700 font-bold font-[cursive] text-4xl mb-14"> IoT Greenhouse 🥬🏡</h1>
+<h1 class="text-white font-bold font-[cursive] text-2xl mb-16 mt-16 scroll-mt-16" id="el2"> This is my Fourth Project! and the most advanced one!</h1>
+<h1 class="text-green-500 font-bold font-[cursive] text-4xl mb-14"> IoT Greenhouse 🥬🏡</h1>
 <div class="flex justify-center gap-64 mb-16">
     <div>
         <h1 class="text-white font-bold font-[cursive] text-lg mb-16 relative top-2"> Here is an image of the prototype:</h1>
@@ -79,12 +89,12 @@
 <p class="text-white font-[cursive] mb-4"> and we used a water sensor to detect water level. The main brain was the ESP32 (5 USD). We also used the same power supply from the magnetic stirrer project.</p>
 <p class="text-white font-[cursive] mb-4">We used the 2 12V fans to work when temperature is high, and a water pump to irrigate the plants. Our main irrigation method was the wicking bid, which utilized water properties</p>
 <p class="text-white font-[cursive] mb-4">A LED strip worked as an actuator when light intensity was low. This project brings mixed feelings because it was exhausting yet fun</p>
-<h1 class="text-white font-bold font-[cursive] text-2xl mb-16 mt-16"> Here is my fifth project! Grade 12 semester 1</h1>
-<h1 class="text-yellow-300 font-bold font-[cursive] text-2xl mb-8"> AI-Driven Metabolism Optimizer</h1>
+<h1 class="text-white font-bold font-[cursive] text-2xl mb-16 mt-16 scroll-mt-16" id="tw1"> Here is my fifth project! Grade 12 semester 1</h1>
+<h1 class="text-yellow-300 font-bold font-[cursive] text-3xl mb-8 relative -top-2"> AI-Driven Metabolism Optimizer 🫁🤖</h1>
 <h1 class="text-white font-bold font-[cursive] text-lg mb-16 relative top-2"> Here are some images of the prototype:</h1>
 <div class=" flex justify-center gap-64">
-    <img src="metab.jpeg" class="w-96 rounded-lg hover:scale-105 transition duration-300">
-    <img src="metabo.jpeg" class="w-96 rounded-lg hover:scale-105 transition duration-300">
+    <img src="metab.jpeg" class="w-80 rounded-lg hover:scale-105 transition duration-300">
+    <img src="metabo.jpeg" class="w-80 rounded-lg hover:scale-105 transition duration-300">
 </div>
 <h1 class="text-red-500 animate-[rainbow_0.7s_linear_infinite] font-bold font-[cursive] text-2xl mb-14 mt-16 relative top-4">Project Description</h1>
 <p class="text-white font-[cursive] text-left"><a href="#top" class="inline-block text-purple text-7xl hover:scale-[1.25] transition duration-250">🔝</a></p>
@@ -92,5 +102,6 @@
 <p class="text-white font-[cursive] mb-4 mt-16">This project utilizes Raspberry Pi Pico 2W and several sensors like MQ135, MQ3, and DHT22 to measure acetone percentages in the breath.</p>
 <p class="text-white font-[cursive] mb-4">Then the data is processed using a decision tree model to classify whether the acetone percentages is affected by temperature and humidity or not</p>
 </div>
+<h1 class="text-white font-bold font-[cursive] text-2xl relative -top-4">Go to home page:<a href="index.html" class="inline-block hover:scale-[1.20] transition duration-300 text-blue-500 hover:text-blue-700 font-bold relative left-4"> click here </a></h1>
 </body>
 </html>
